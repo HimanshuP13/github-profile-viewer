@@ -33,8 +33,8 @@ It allows users to search any GitHub username and view profile details along wit
 ---
 
 ## 📸 Screenshots
-![Profile](assets/Profile.png)
-![Repo](assets/Repo.png)
+![Profile](src/assets/Profile.png)
+![Repo](src/assets/Repo.png)
 
 > 
 > Example:
